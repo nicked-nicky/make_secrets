@@ -1,0 +1,19 @@
+[project]
+name = "make-secrets"
+version = "0.1.0"
+description = "Generate the secrets a flow needs as plain .txt files"
+readme = "README.md"
+authors = [
+    { name = "nicked-nicky", email = "nicked.0.nicky@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "questionary>=2.1.1",
+]
+
+[project.scripts]
+make-secrets = "make_secrets:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
